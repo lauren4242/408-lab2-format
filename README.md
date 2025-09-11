@@ -27,3 +27,9 @@ To run the tests for the project, run the following command:
 ```bash
 npm test
 ```
+
+# Sources
+
+https://www.w3schools.com/Tags/att_time_datetime.asp
+https://www.w3schools.com/TAGS/tag_acronym.asp
+https://www.w3schools.com/csS/css3_object-fit.asp
