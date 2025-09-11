@@ -1,8 +1,7 @@
 # web-dev-starter
 
-This is a starter project for web development with no frameworks and minimal
-dependencies. It is intended to be a starting point for web development projects
-that are written in plain HTML, CSS, and JavaScript.
+This is a site containing a marked up letter,
+intended for practice with text in HTML.
 
 ## Getting Started
 
@@ -33,3 +32,4 @@ npm test
 https://www.w3schools.com/Tags/att_time_datetime.asp
 https://www.w3schools.com/TAGS/tag_acronym.asp
 https://www.w3schools.com/csS/css3_object-fit.asp
+https://www.w3schools.com/tags/tag_sup.asp
